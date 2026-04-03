@@ -1,0 +1,41 @@
+ <form #formularz = "ngForm" (ngSubmit)="dodaj(formularz)" >
+    <h2>Dodawanie ogłoszenia</h2>
+<label for="select" class="form-label">Wybierz użytkownika</label>
+<select name="select" id="select" [(ngModel)]="selectedUserId">
+
+        @for (uzytkownik of uzytkownicy; track uzytkownik.id) {
+            <option [value]="uzytkownik.id">
+           {{uzytkownik.id}} {{uzytkownik.imie}} {{uzytkownik.nazwisko}}
+            </option>
+        }@empty {
+            <option value="0">
+            Pusty
+            </option>
+        }
+</select>
+<label for="select2" class="form-label">Wybierz kategorie ogłoszenia</label>
+<select name="select2" id="select2" [(ngModel)]="selectedCategoryId">
+
+        @for (kategoria of kategorie; track kategoria.id) {
+            <option [value]="kategoria.id">
+            {{kategoria.id}} {{kategoria.nazwa}}
+            </option>
+        }@empty {
+            <option value="0">
+            Pusty
+            </option>
+        }
+</select>
+<div class="form-group mb-2">
+        <label for="tytul" class="form-label">Tytuł ogłoszenia</label>
+        <input type="text" name="tytul" id="tytul" class="form-control bg-info" ngModel>
+      </div>
+      <div class="form-group mb-2">
+        <label for="tresc" class="form-label">Treść ogłoszenia</label>
+        <input type="text" name="tresc" id="tresc" class="form-control bg-info" ngModel>
+      </div>
+<button type="submit" class="btn btn-primary">Dodaj</button>
+@if (dodano) {
+  <p class="mt-2">{{dodano}}</p>
+}
+</form>

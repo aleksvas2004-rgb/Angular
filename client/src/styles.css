@@ -1,0 +1,63 @@
+/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body {
+  font-family: Tahoma, sans-serif;
+  font-size: 120%;
+  padding: 5px;
+  margin: 0;
+}
+
+.banner {
+  background-color: #40271A;
+  color: #ffffff;
+  height: 80px;
+}
+
+.main {
+  align-items: stretch;
+}
+
+.panel {
+  box-sizing: border-box;
+}
+
+.panel-left {
+  background-color: #DBB29C;
+  height: 700px;
+  width: 34%;
+}
+
+.panel-middle {
+  background-color: #FFE3D4;
+  height: 700px;
+  width: 33%;
+  overflow-y: auto;
+}
+
+.panel-right {
+  background-color: #DBB29C;
+  height: 700px;
+  width: 33%;
+}
+
+.footer {
+  background-color: #40271A;
+  color: #ffffff;
+}
+
+.cennik,
+.cennik th,
+.cennik td {
+  border: 1px dashed brown;
+}
+
+.cennik {
+  width: 500px;
+  border-collapse: collapse;
+  background-color: #DBB29C;
+}
+
+ol {
+  list-style-type: upper-roman;
+}

@@ -1,0 +1,12 @@
+<div class="container">
+    
+    
+   
+    <ol>
+        @for (kategoria of kategorie; track kategoria.id) {
+            <li class="mb-2">{{kategoria.nazwa}}</li>
+        }@empty {
+            <li>There are no items.</li>
+        }
+    </ol>
+</div>

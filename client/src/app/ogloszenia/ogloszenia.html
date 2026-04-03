@@ -1,0 +1,23 @@
+<div>
+    
+    @for (kategoria of kategorie; track kategoria.id) {
+        <div class="form-check form-check-inline">
+            <input
+                type="checkbox"
+                name="kategoria"
+                [attr.id]="'kat-' + kategoria.id"
+                class="form-check-input"
+                [checked]="kategoria.id === kategoriaWybrana"
+                (change)="setKategoria(kategoria.id, $event.target.checked)"
+            >
+            <label [attr.for]="'kat-' + kategoria.id">{{kategoria.nazwa}}</label>
+        </div>
+    }
+
+    @for (ogloszenie of ogloszenia; track ogloszenie.id) {
+            <h3>{{ogloszenie.id}} {{ogloszenie.tytul}}</h3>
+            <p>{{ogloszenie.tresc}}</p>
+            <p>Telefon kontaktowy: {{ogloszenie.telefon}}</p>
+        }
+
+</div>
